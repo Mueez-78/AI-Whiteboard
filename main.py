@@ -7,6 +7,7 @@ cap = cv2.VideoCapture(0)
 cap.set(3, 1280)
 cap.set(4, 720)
 
+
 canvas = np.zeros((720, 1280, 3), np.uint8)
 
 mp_hands = mp.solutions.hands
