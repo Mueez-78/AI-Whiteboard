@@ -2,6 +2,7 @@ import cv2
 import numpy as np
 import mediapipe as mp
 
+
 cap = cv2.VideoCapture(0)
 cap.set(3, 1280)
 cap.set(4, 720)
